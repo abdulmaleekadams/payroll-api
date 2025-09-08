@@ -1,0 +1,6 @@
+// src/common/decorators/response-message.decorator.ts
+import { SetMetadata } from '@nestjs/common';
+
+export const RESPONSE_MESSAGE_KEY = 'custom:response_message';
+export const ResponseMessage = (message: string) =>
+  SetMetadata(RESPONSE_MESSAGE_KEY, message);

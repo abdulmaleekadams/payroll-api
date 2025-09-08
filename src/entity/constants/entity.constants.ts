@@ -1,0 +1,28 @@
+export const DEFAULT_ENTITY_ACTIONS = [
+  'CREATE',
+  'UPDATE',
+  'DELETE',
+  'VIEW',
+  'CHECKER',
+];
+
+export const DEFAULT_ENTITIES = [
+  'EMPLOYEE',
+  'PAYROLL',
+  'BRANCH',
+  'USER',
+  'ROLE',
+  'DASHBOARD',
+  'GRADE',
+  'GRADE_LEVEL',
+  'SALARY_PACKAGE',
+  'SUB_BRANCH',
+  'DESIGNATION',
+  'CONTRACT_TYPE',
+  'UNIT',
+  'DEPARTMENT',
+  'PFA',
+  'QUEUE',
+  'TAX_JURISDICTION',
+  'REGION',
+];

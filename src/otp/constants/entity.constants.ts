@@ -1,0 +1,1 @@
+export const DEFAULT_ENTITY_ACTIONS = ['CREATE', 'UPDATE', 'DELETE', 'VIEW'];
